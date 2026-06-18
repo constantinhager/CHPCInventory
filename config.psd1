@@ -7,7 +7,7 @@ Project Configuration File
 
 	# Automatically publish all functions stored under the `functions` folder
 	# Enabling this removes the need to manually maintain the list of functions to export in the module manifest
-	ExportFunctions = $false
+	ExportFunctions = $true
 
 	# Whether a successful publishing should also lead to creating a Release on Github
 	GithubRelease = $true
